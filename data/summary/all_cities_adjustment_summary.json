@@ -1,80 +1,40 @@
 {
-  "generated_at": "2026-11-29T20:43:07.084649",
+  "generated_at": "2026-11-30T20:34:16.912398",
   "cities": {
     "Mumbai": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "city": "Mumbai",
       "adjusted": false,
       "groups": {}
     },
     "Delhi": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "city": "Delhi",
       "adjusted": false,
       "groups": {}
     },
     "Chennai": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "city": "Chennai",
       "adjusted": true,
       "groups": {
-        "PRmsl/uv": {
-          "HLSTM_GRU": {
-            "lr": 0.0001,
-            "pre_err": 130.995,
-            "post_err": 158.8374,
-            "improved": false
-          },
-          "GRU": {
-            "lr": 5e-05,
-            "pre_err": 167.2544,
-            "post_err": 90.518,
-            "improved": true
-          },
-          "ANN": {
-            "lr": 5e-05,
-            "pre_err": 153.7267,
-            "post_err": 120.68,
-            "improved": true
-          }
-        },
         "PRmsl/mv": {
           "HLSTM_GRU": {
             "lr": 5e-05,
-            "pre_err": 111.8524,
-            "post_err": 55.6326,
-            "improved": true
-          },
-          "GRU": {
-            "lr": 0.0003,
-            "pre_err": 217.3713,
-            "post_err": 194.2307,
-            "improved": true
-          },
-          "ANN": {
-            "lr": 5e-05,
-            "pre_err": 172.2269,
-            "post_err": 135.4482,
-            "improved": true
-          }
-        },
-        "RH2m/uv": {
-          "HLSTM_GRU": {
-            "lr": 0.0001,
-            "pre_err": 10.9528,
-            "post_err": 13.1942,
+            "pre_err": 25.5025,
+            "post_err": 33.5306,
             "improved": false
           },
           "GRU": {
-            "lr": 0.0001,
-            "pre_err": 12.9009,
-            "post_err": 12.622,
+            "lr": 0.0003,
+            "pre_err": 61.0915,
+            "post_err": 16.0322,
             "improved": true
           },
           "ANN": {
             "lr": 5e-05,
-            "pre_err": 17.191,
-            "post_err": 12.4591,
+            "pre_err": 61.2244,
+            "post_err": 18.9713,
             "improved": true
           }
         }
