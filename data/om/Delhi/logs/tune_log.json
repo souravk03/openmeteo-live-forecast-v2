@@ -1,12 +1,6 @@
 [
   {
     "city": "Delhi",
-    "tuned": false,
-    "groups": {},
-    "timestamp": "2026-10-11T20:56:07.982518"
-  },
-  {
-    "city": "Delhi",
     "tuned": true,
     "groups": {
       "PRmsl/uv": {
@@ -331,5 +325,11 @@
     "tuned": false,
     "groups": {},
     "timestamp": "2026-11-29T20:36:40.118291"
+  },
+  {
+    "city": "Delhi",
+    "tuned": false,
+    "groups": {},
+    "timestamp": "2026-11-30T20:31:01.547009"
   }
 ]
