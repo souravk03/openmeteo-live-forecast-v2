@@ -5192,5 +5192,32 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "city": "Chennai",
+    "adjusted": true,
+    "groups": {
+      "PRmsl/mv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 51.7308,
+          "post_err": 43.5417,
+          "improved": true
+        },
+        "GRU": {
+          "lr": 0.0001,
+          "pre_err": 50.8122,
+          "post_err": 205.515,
+          "improved": false
+        },
+        "ANN": {
+          "lr": 0.0003,
+          "pre_err": 36.9663,
+          "post_err": 7.0491,
+          "improved": true
+        }
+      }
+    }
   }
 ]
