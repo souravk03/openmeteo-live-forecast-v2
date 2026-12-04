@@ -5273,5 +5273,11 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "city": "Chennai",
+    "adjusted": false,
+    "groups": {}
   }
 ]
