@@ -6209,5 +6209,52 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "city": "Mumbai",
+    "adjusted": true,
+    "groups": {
+      "RH2m/uv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 5.5036,
+          "post_err": 7.3483,
+          "improved": false
+        },
+        "GRU": {
+          "lr": 5e-05,
+          "pre_err": 12.5107,
+          "post_err": 10.6918,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 0.0003,
+          "pre_err": 1.9591,
+          "post_err": 3.8862,
+          "improved": false
+        }
+      },
+      "RH2m/mv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 4.1943,
+          "post_err": 9.3339,
+          "improved": false
+        },
+        "GRU": {
+          "lr": 5e-05,
+          "pre_err": 7.2284,
+          "post_err": 6.5118,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 5e-05,
+          "pre_err": 5.1638,
+          "post_err": 6.2142,
+          "improved": false
+        }
+      }
+    }
   }
 ]
