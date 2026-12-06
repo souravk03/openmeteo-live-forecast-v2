@@ -3355,5 +3355,32 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "city": "Delhi",
+    "adjusted": true,
+    "groups": {
+      "PRmsl/mv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 371.6009,
+          "post_err": 209.1843,
+          "improved": true
+        },
+        "GRU": {
+          "lr": 5e-05,
+          "pre_err": 164.7104,
+          "post_err": 130.1197,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 0.0001,
+          "pre_err": 304.9152,
+          "post_err": 209.771,
+          "improved": true
+        }
+      }
+    }
   }
 ]
