@@ -1,359 +1,359 @@
 {
-  "generated_at": "2026-12-06T20:44:16.325237",
+  "generated_at": "2026-12-07T20:42:29.639259",
   "cities": {
     "Mumbai": {
-      "verified_rows": 495,
+      "verified_rows": 498,
       "per_target": {
         "PRmsl": {
           "uv_HLSTM_GRU": {
-            "mae_all": 88.155,
-            "mae_last7": 77.8883
+            "mae_all": 88.1427,
+            "mae_last7": 77.9339
           },
           "uv_GRU": {
-            "mae_all": 98.2625,
-            "mae_last7": 87.3269
+            "mae_all": 98.0699,
+            "mae_last7": 87.582
           },
           "uv_ANN": {
-            "mae_all": 85.3956,
-            "mae_last7": 94.1095
+            "mae_all": 85.5023,
+            "mae_last7": 87.3822
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 104.1315,
-            "mae_last7": 109.5263
+            "mae_all": 104.6974,
+            "mae_last7": 136.1392
           },
           "mv_GRU": {
-            "mae_all": 88.097,
-            "mae_last7": 90.5341
+            "mae_all": 88.0918,
+            "mae_last7": 87.766
           },
           "mv_ANN": {
-            "mae_all": 82.3484,
-            "mae_last7": 68.0862
+            "mae_all": 82.2935,
+            "mae_last7": 67.0346
           },
           "ensemble_uv": {
-            "mae_all": 77.0261,
-            "mae_last7": 85.4263
+            "mae_all": 77.0751,
+            "mae_last7": 83.2841
           },
           "ensemble_mv": {
-            "mae_all": 84.6836,
-            "mae_last7": 82.2552
+            "mae_all": 84.8934,
+            "mae_last7": 90.9752
           },
           "ensemble_all": {
-            "mae_all": 76.6059,
-            "mae_last7": 83.8408
+            "mae_all": 76.761,
+            "mae_last7": 87.1297
           }
         },
         "RH2m": {
           "uv_HLSTM_GRU": {
-            "mae_all": 4.5367,
-            "mae_last7": 5.8751
+            "mae_all": 4.52,
+            "mae_last7": 5.3826
           },
           "uv_GRU": {
-            "mae_all": 4.3367,
-            "mae_last7": 6.6339
+            "mae_all": 4.3239,
+            "mae_last7": 6.6286
           },
           "uv_ANN": {
-            "mae_all": 4.6238,
-            "mae_last7": 6.5749
+            "mae_all": 4.6287,
+            "mae_last7": 7.2465
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 4.4476,
-            "mae_last7": 6.6782
+            "mae_all": 4.4339,
+            "mae_last7": 6.5469
           },
           "mv_GRU": {
-            "mae_all": 4.0033,
-            "mae_last7": 5.9735
+            "mae_all": 4.0066,
+            "mae_last7": 6.3683
           },
           "mv_ANN": {
-            "mae_all": 4.1904,
-            "mae_last7": 5.2696
+            "mae_all": 4.1855,
+            "mae_last7": 5.4376
           },
           "ensemble_uv": {
-            "mae_all": 4.2551,
-            "mae_last7": 6.3171
+            "mae_all": 4.2483,
+            "mae_last7": 6.375
           },
           "ensemble_mv": {
-            "mae_all": 3.9903,
-            "mae_last7": 5.9344
+            "mae_all": 3.9778,
+            "mae_last7": 5.8723
           },
           "ensemble_all": {
-            "mae_all": 3.998,
-            "mae_last7": 6.0863
+            "mae_all": 3.9892,
+            "mae_last7": 6.0842
           }
         },
         "TMP2m": {
           "uv_HLSTM_GRU": {
-            "mae_all": 0.7714,
-            "mae_last7": 0.4828
+            "mae_all": 0.7672,
+            "mae_last7": 0.4271
           },
           "uv_GRU": {
-            "mae_all": 0.6784,
-            "mae_last7": 0.3498
+            "mae_all": 0.6746,
+            "mae_last7": 0.3165
           },
           "uv_ANN": {
-            "mae_all": 0.5304,
-            "mae_last7": 0.4331
+            "mae_all": 0.5287,
+            "mae_last7": 0.4597
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 0.7441,
-            "mae_last7": 0.4522
+            "mae_all": 0.7401,
+            "mae_last7": 0.4452
           },
           "mv_GRU": {
-            "mae_all": 0.597,
-            "mae_last7": 0.419
+            "mae_all": 0.5935,
+            "mae_last7": 0.3365
           },
           "mv_ANN": {
-            "mae_all": 0.4894,
-            "mae_last7": 0.6045
+            "mae_all": 0.4879,
+            "mae_last7": 0.5753
           },
           "ensemble_uv": {
-            "mae_all": 0.5842,
-            "mae_last7": 0.3803
+            "mae_all": 0.5811,
+            "mae_last7": 0.3851
           },
           "ensemble_mv": {
-            "mae_all": 0.5192,
-            "mae_last7": 0.4919
+            "mae_all": 0.5167,
+            "mae_last7": 0.4506
           },
           "ensemble_all": {
-            "mae_all": 0.5229,
-            "mae_last7": 0.4164
+            "mae_all": 0.5198,
+            "mae_last7": 0.3934
           }
         }
       }
     },
     "Delhi": {
-      "verified_rows": 495,
+      "verified_rows": 498,
       "per_target": {
         "PRmsl": {
           "uv_HLSTM_GRU": {
-            "mae_all": 124.4781,
-            "mae_last7": 163.7303
+            "mae_all": 124.1895,
+            "mae_last7": 160.8183
           },
           "uv_GRU": {
-            "mae_all": 129.3615,
-            "mae_last7": 83.3881
+            "mae_all": 129.029,
+            "mae_last7": 92.1858
           },
           "uv_ANN": {
-            "mae_all": 109.2269,
-            "mae_last7": 137.803
+            "mae_all": 108.7657,
+            "mae_last7": 127.78
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 138.5609,
-            "mae_last7": 200.4244
+            "mae_all": 138.557,
+            "mae_last7": 206.193
           },
           "mv_GRU": {
-            "mae_all": 146.5452,
-            "mae_last7": 149.17
+            "mae_all": 146.0035,
+            "mae_last7": 155.9877
           },
           "mv_ANN": {
-            "mae_all": 108.3952,
-            "mae_last7": 193.7698
+            "mae_all": 108.1107,
+            "mae_last7": 185.6585
           },
           "ensemble_uv": {
-            "mae_all": 113.4491,
-            "mae_last7": 125.4618
+            "mae_all": 112.8361,
+            "mae_last7": 118.2176
           },
           "ensemble_mv": {
-            "mae_all": 112.6145,
-            "mae_last7": 180.2741
+            "mae_all": 112.4496,
+            "mae_last7": 182.6131
           },
           "ensemble_all": {
-            "mae_all": 99.9177,
-            "mae_last7": 152.868
+            "mae_all": 99.6077,
+            "mae_last7": 150.4154
           }
         },
         "RH2m": {
           "uv_HLSTM_GRU": {
-            "mae_all": 5.084,
-            "mae_last7": 2.1727
+            "mae_all": 5.125,
+            "mae_last7": 3.2362
           },
           "uv_GRU": {
-            "mae_all": 5.0598,
-            "mae_last7": 2.3011
+            "mae_all": 5.0859,
+            "mae_last7": 2.833
           },
           "uv_ANN": {
-            "mae_all": 4.5522,
-            "mae_last7": 1.9248
+            "mae_all": 4.587,
+            "mae_last7": 2.8042
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 4.7984,
-            "mae_last7": 3.9094
+            "mae_all": 4.8154,
+            "mae_last7": 3.9462
           },
           "mv_GRU": {
-            "mae_all": 4.483,
-            "mae_last7": 2.5624
+            "mae_all": 4.506,
+            "mae_last7": 3.0632
           },
           "mv_ANN": {
-            "mae_all": 4.6038,
-            "mae_last7": 2.7456
+            "mae_all": 4.6295,
+            "mae_last7": 3.1245
           },
           "ensemble_uv": {
-            "mae_all": 4.8505,
-            "mae_last7": 2.0331
+            "mae_all": 4.8847,
+            "mae_last7": 2.858
           },
           "ensemble_mv": {
-            "mae_all": 4.4252,
-            "mae_last7": 2.9856
+            "mae_all": 4.4483,
+            "mae_last7": 3.2911
           },
           "ensemble_all": {
-            "mae_all": 4.5385,
-            "mae_last7": 2.0873
+            "mae_all": 4.5678,
+            "mae_last7": 2.6526
           }
         },
         "TMP2m": {
           "uv_HLSTM_GRU": {
-            "mae_all": 1.1565,
-            "mae_last7": 0.9318
+            "mae_all": 1.1506,
+            "mae_last7": 0.8919
           },
           "uv_GRU": {
-            "mae_all": 1.0745,
-            "mae_last7": 0.5771
+            "mae_all": 1.0756,
+            "mae_last7": 0.7182
           },
           "uv_ANN": {
-            "mae_all": 0.9698,
-            "mae_last7": 0.5553
+            "mae_all": 0.9735,
+            "mae_last7": 0.7076
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 1.026,
-            "mae_last7": 0.7684
+            "mae_all": 1.0253,
+            "mae_last7": 0.7625
           },
           "mv_GRU": {
-            "mae_all": 1.0973,
-            "mae_last7": 1.1391
+            "mae_all": 1.0932,
+            "mae_last7": 1.1555
           },
           "mv_ANN": {
-            "mae_all": 0.9826,
-            "mae_last7": 0.5139
+            "mae_all": 0.9842,
+            "mae_last7": 0.6919
           },
           "ensemble_uv": {
-            "mae_all": 0.9468,
-            "mae_last7": 0.5434
+            "mae_all": 0.9472,
+            "mae_last7": 0.6539
           },
           "ensemble_mv": {
-            "mae_all": 0.9962,
-            "mae_last7": 0.762
+            "mae_all": 0.9954,
+            "mae_last7": 0.8255
           },
           "ensemble_all": {
-            "mae_all": 0.9469,
-            "mae_last7": 0.6433
+            "mae_all": 0.9468,
+            "mae_last7": 0.7303
           }
         }
       }
     },
     "Chennai": {
-      "verified_rows": 495,
+      "verified_rows": 498,
       "per_target": {
         "PRmsl": {
           "uv_HLSTM_GRU": {
-            "mae_all": 77.2491,
-            "mae_last7": 65.871
+            "mae_all": 77.1767,
+            "mae_last7": 68.843
           },
           "uv_GRU": {
-            "mae_all": 93.1026,
-            "mae_last7": 35.6247
+            "mae_all": 92.7551,
+            "mae_last7": 39.5005
           },
           "uv_ANN": {
-            "mae_all": 73.427,
-            "mae_last7": 52.8128
+            "mae_all": 73.1801,
+            "mae_last7": 50.2252
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 91.777,
-            "mae_last7": 31.8955
+            "mae_all": 91.4666,
+            "mae_last7": 34.0935
           },
           "mv_GRU": {
-            "mae_all": 89.5837,
-            "mae_last7": 95.4046
+            "mae_all": 89.8243,
+            "mae_last7": 105.0518
           },
           "mv_ANN": {
-            "mae_all": 77.5239,
-            "mae_last7": 55.6648
+            "mae_all": 77.1491,
+            "mae_last7": 49.2334
           },
           "ensemble_uv": {
-            "mae_all": 71.2407,
-            "mae_last7": 49.1084
+            "mae_all": 70.8168,
+            "mae_last7": 45.1045
           },
           "ensemble_mv": {
-            "mae_all": 76.6235,
-            "mae_last7": 49.3617
+            "mae_all": 76.4721,
+            "mae_last7": 52.0767
           },
           "ensemble_all": {
-            "mae_all": 69.9562,
-            "mae_last7": 44.5107
+            "mae_all": 69.6873,
+            "mae_last7": 43.7413
           }
         },
         "RH2m": {
           "uv_HLSTM_GRU": {
-            "mae_all": 5.327,
-            "mae_last7": 2.3544
+            "mae_all": 5.3306,
+            "mae_last7": 1.8806
           },
           "uv_GRU": {
-            "mae_all": 4.4889,
-            "mae_last7": 2.2194
+            "mae_all": 4.5026,
+            "mae_last7": 2.2446
           },
           "uv_ANN": {
-            "mae_all": 4.8684,
-            "mae_last7": 4.8413
+            "mae_all": 4.8859,
+            "mae_last7": 4.7833
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 5.305,
-            "mae_last7": 2.4424
+            "mae_all": 5.3068,
+            "mae_last7": 1.7984
           },
           "mv_GRU": {
-            "mae_all": 4.8814,
-            "mae_last7": 3.5862
+            "mae_all": 4.893,
+            "mae_last7": 3.2048
           },
           "mv_ANN": {
-            "mae_all": 4.9613,
-            "mae_last7": 3.0574
+            "mae_all": 4.9674,
+            "mae_last7": 2.9044
           },
           "ensemble_uv": {
-            "mae_all": 4.7555,
-            "mae_last7": 2.7475
+            "mae_all": 4.768,
+            "mae_last7": 2.5787
           },
           "ensemble_mv": {
-            "mae_all": 4.7944,
-            "mae_last7": 2.9661
+            "mae_all": 4.8025,
+            "mae_last7": 2.5733
           },
           "ensemble_all": {
-            "mae_all": 4.679,
-            "mae_last7": 2.6509
+            "mae_all": 4.6898,
+            "mae_last7": 2.3701
           }
         },
         "TMP2m": {
           "uv_HLSTM_GRU": {
-            "mae_all": 0.8076,
-            "mae_last7": 0.3573
+            "mae_all": 0.8056,
+            "mae_last7": 0.4114
           },
           "uv_GRU": {
-            "mae_all": 0.6892,
-            "mae_last7": 0.3178
+            "mae_all": 0.6869,
+            "mae_last7": 0.3594
           },
           "uv_ANN": {
-            "mae_all": 0.7127,
-            "mae_last7": 0.6488
+            "mae_all": 0.7084,
+            "mae_last7": 0.601
           },
           "mv_HLSTM_GRU": {
-            "mae_all": 0.7614,
-            "mae_last7": 0.4053
+            "mae_all": 0.7623,
+            "mae_last7": 0.4318
           },
           "mv_GRU": {
-            "mae_all": 0.7636,
-            "mae_last7": 0.6551
+            "mae_all": 0.7596,
+            "mae_last7": 0.602
           },
           "mv_ANN": {
-            "mae_all": 0.7568,
-            "mae_last7": 0.5221
+            "mae_all": 0.7533,
+            "mae_last7": 0.5456
           },
           "ensemble_uv": {
-            "mae_all": 0.6987,
-            "mae_last7": 0.4175
+            "mae_all": 0.696,
+            "mae_last7": 0.4334
           },
           "ensemble_mv": {
-            "mae_all": 0.6963,
-            "mae_last7": 0.3738
+            "mae_all": 0.694,
+            "mae_last7": 0.3637
           },
           "ensemble_all": {
-            "mae_all": 0.6776,
-            "mae_last7": 0.3948
+            "mae_all": 0.6753,
+            "mae_last7": 0.3976
           }
         }
       }
