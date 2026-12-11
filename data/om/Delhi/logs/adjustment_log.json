@@ -3530,5 +3530,72 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-11",
+    "city": "Delhi",
+    "adjusted": true,
+    "groups": {
+      "PRmsl/mv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 200.1938,
+          "post_err": 234.7664,
+          "improved": false
+        },
+        "GRU": {
+          "lr": 5e-05,
+          "pre_err": 223.8519,
+          "post_err": 218.635,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 5e-05,
+          "pre_err": 123.3319,
+          "post_err": 104.7461,
+          "improved": true
+        }
+      },
+      "TMP2m/uv": {
+        "HLSTM_GRU": {
+          "lr": 0.0003,
+          "pre_err": 1.0789,
+          "post_err": 2.8124,
+          "improved": false
+        },
+        "GRU": {
+          "lr": 0.0003,
+          "pre_err": 1.6889,
+          "post_err": 0.661,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 5e-05,
+          "pre_err": 1.6225,
+          "post_err": 1.6822,
+          "improved": false
+        }
+      },
+      "TMP2m/mv": {
+        "HLSTM_GRU": {
+          "lr": 0.0001,
+          "pre_err": 1.4882,
+          "post_err": 0.5114,
+          "improved": true
+        },
+        "GRU": {
+          "lr": 0.0003,
+          "pre_err": 1.1671,
+          "post_err": 0.8421,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 5e-05,
+          "pre_err": 1.817,
+          "post_err": 1.8135,
+          "improved": true
+        }
+      }
+    }
   }
 ]
