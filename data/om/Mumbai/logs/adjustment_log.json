@@ -6491,5 +6491,11 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "city": "Mumbai",
+    "adjusted": false,
+    "groups": {}
   }
 ]
