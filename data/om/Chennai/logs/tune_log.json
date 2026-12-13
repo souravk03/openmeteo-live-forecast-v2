@@ -1,12 +1,6 @@
 [
   {
     "city": "Chennai",
-    "tuned": false,
-    "groups": {},
-    "timestamp": "2026-10-24T20:31:14.719834"
-  },
-  {
-    "city": "Chennai",
     "tuned": true,
     "groups": {
       "RH2m/mv": {
@@ -757,5 +751,11 @@
     "tuned": false,
     "groups": {},
     "timestamp": "2026-12-12T20:31:25.452894"
+  },
+  {
+    "city": "Chennai",
+    "tuned": false,
+    "groups": {},
+    "timestamp": "2026-12-13T20:33:13.649624"
   }
 ]
