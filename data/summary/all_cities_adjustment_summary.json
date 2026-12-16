@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-15T20:30:27.288662",
+  "generated_at": "2026-12-16T20:31:48.631640",
   "cities": {
     "Mumbai": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "city": "Mumbai",
       "adjusted": false,
       "groups": {}
     },
     "Delhi": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "city": "Delhi",
       "adjusted": true,
       "groups": {
         "TMP2m/uv": {
           "HLSTM_GRU": {
             "lr": 5e-05,
-            "pre_err": 2.9056,
-            "post_err": 1.9293,
+            "pre_err": 1.4548,
+            "post_err": 0.1567,
             "improved": true
           },
           "GRU": {
-            "lr": 5e-05,
-            "pre_err": 1.6649,
-            "post_err": 1.1978,
-            "improved": true
+            "lr": 0.0003,
+            "pre_err": 0.4636,
+            "post_err": 1.007,
+            "improved": false
           },
           "ANN": {
-            "lr": 5e-05,
-            "pre_err": 3.0635,
-            "post_err": 2.3764,
+            "lr": 0.0003,
+            "pre_err": 1.98,
+            "post_err": 1.6114,
             "improved": true
           }
         },
         "TMP2m/mv": {
           "HLSTM_GRU": {
-            "lr": 0.0001,
-            "pre_err": 2.313,
-            "post_err": 1.4701,
-            "improved": true
+            "lr": 0.0003,
+            "pre_err": 0.9347,
+            "post_err": 2.7207,
+            "improved": false
           },
           "GRU": {
             "lr": 5e-05,
-            "pre_err": 2.5173,
-            "post_err": 1.203,
-            "improved": true
+            "pre_err": 0.323,
+            "post_err": 0.4936,
+            "improved": false
           },
           "ANN": {
             "lr": 5e-05,
-            "pre_err": 2.7587,
-            "post_err": 1.4257,
+            "pre_err": 1.5592,
+            "post_err": 0.3617,
             "improved": true
           }
         }
       }
     },
     "Chennai": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "city": "Chennai",
       "adjusted": false,
       "groups": {}
