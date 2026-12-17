@@ -3,12 +3,6 @@
     "city": "Delhi",
     "tuned": false,
     "groups": {},
-    "timestamp": "2026-10-28T20:45:29.284580"
-  },
-  {
-    "city": "Delhi",
-    "tuned": false,
-    "groups": {},
     "timestamp": "2026-10-29T20:37:49.999710"
   },
   {
@@ -298,5 +292,44 @@
     "tuned": false,
     "groups": {},
     "timestamp": "2026-12-16T20:30:32.350750"
+  },
+  {
+    "city": "Delhi",
+    "tuned": true,
+    "groups": {
+      "TMP2m/mv": {
+        "HLSTM_GRU": {
+          "params": {
+            "seq_len": 60,
+            "lr": 0.0018423877383079478,
+            "wd": 3.724470941620567e-05,
+            "batch_size": 8,
+            "dropout": 0.06666101331735128
+          },
+          "val_mse": 1000000000.0
+        },
+        "GRU": {
+          "params": {
+            "seq_len": 30,
+            "lr": 0.000304352684800549,
+            "wd": 0.0001652992546742564,
+            "batch_size": 8,
+            "dropout": 0.2786522666095267
+          },
+          "val_mse": 1000000000.0
+        },
+        "ANN": {
+          "params": {
+            "seq_len": 90,
+            "lr": 7.33184384738413e-05,
+            "wd": 0.0004888706904454288,
+            "batch_size": 8,
+            "dropout": 0.2848951969629921
+          },
+          "val_mse": 1000000000.0
+        }
+      }
+    },
+    "timestamp": "2026-12-17T20:34:19.000146"
   }
 ]
