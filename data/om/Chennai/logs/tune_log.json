@@ -1,45 +1,6 @@
 [
   {
     "city": "Chennai",
-    "tuned": true,
-    "groups": {
-      "RH2m/mv": {
-        "HLSTM_GRU": {
-          "params": {
-            "seq_len": 60,
-            "lr": 0.0002881827326994068,
-            "wd": 4.878101367599079e-06,
-            "batch_size": 32,
-            "dropout": 0.2265379529279601
-          },
-          "val_mse": 1000000000.0
-        },
-        "GRU": {
-          "params": {
-            "seq_len": 45,
-            "lr": 9.034828449947453e-05,
-            "wd": 0.00012935769975944245,
-            "batch_size": 32,
-            "dropout": 0.19823809551189323
-          },
-          "val_mse": 1000000000.0
-        },
-        "ANN": {
-          "params": {
-            "seq_len": 45,
-            "lr": 5.311630813169232e-05,
-            "wd": 1.4722777748771775e-06,
-            "batch_size": 32,
-            "dropout": 0.28656634041440776
-          },
-          "val_mse": 1000000000.0
-        }
-      }
-    },
-    "timestamp": "2026-10-28T20:54:34.618734"
-  },
-  {
-    "city": "Chennai",
     "tuned": false,
     "groups": {},
     "timestamp": "2026-10-29T20:45:38.828752"
@@ -594,5 +555,11 @@
     "tuned": false,
     "groups": {},
     "timestamp": "2026-12-16T20:31:15.967068"
+  },
+  {
+    "city": "Chennai",
+    "tuned": false,
+    "groups": {},
+    "timestamp": "2026-12-17T20:35:12.052379"
   }
 ]
