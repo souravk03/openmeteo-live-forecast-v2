@@ -54,27 +54,27 @@
   "TMP2m": {
     "HLSTM_GRU": {
       "seq_len": 60,
-      "lr": 0.0001,
-      "wd": 0.0001,
-      "batch_size": 16,
-      "dropout": 0.0,
-      "val_mse": null
+      "lr": 0.0018423877383079478,
+      "wd": 3.724470941620567e-05,
+      "batch_size": 8,
+      "dropout": 0.06666101331735128,
+      "val_mse": 1000000000.0
     },
     "GRU": {
-      "seq_len": 60,
-      "lr": 0.0001,
-      "wd": 0.0001,
-      "batch_size": 16,
-      "dropout": 0.0,
-      "val_mse": null
+      "seq_len": 30,
+      "lr": 0.000304352684800549,
+      "wd": 0.0001652992546742564,
+      "batch_size": 8,
+      "dropout": 0.2786522666095267,
+      "val_mse": 1000000000.0
     },
     "ANN": {
-      "seq_len": 60,
-      "lr": 0.0001,
-      "wd": 0.0001,
-      "batch_size": 16,
-      "dropout": 0.0,
-      "val_mse": null
+      "seq_len": 90,
+      "lr": 7.33184384738413e-05,
+      "wd": 0.0004888706904454288,
+      "batch_size": 8,
+      "dropout": 0.2848951969629921,
+      "val_mse": 1000000000.0
     }
   }
 }
