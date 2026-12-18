@@ -1,82 +1,61 @@
 {
-  "generated_at": "2026-12-17T20:35:47.458744",
+  "generated_at": "2026-12-18T20:35:29.799501",
   "cities": {
     "Mumbai": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "city": "Mumbai",
-      "adjusted": true,
-      "groups": {
-        "TMP2m/uv": {
-          "HLSTM_GRU": {
-            "lr": 0.0001,
-            "pre_err": 1.3474,
-            "post_err": 1.2382,
-            "improved": true
-          },
-          "GRU": {
-            "lr": 5e-05,
-            "pre_err": 1.383,
-            "post_err": 0.5361,
-            "improved": true
-          },
-          "ANN": {
-            "lr": 0.0001,
-            "pre_err": 1.2823,
-            "post_err": 1.0248,
-            "improved": true
-          }
-        }
-      }
+      "adjusted": false,
+      "groups": {}
     },
     "Delhi": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "city": "Delhi",
       "adjusted": true,
       "groups": {
         "TMP2m/uv": {
           "HLSTM_GRU": {
             "lr": 5e-05,
-            "pre_err": 1.0052,
-            "post_err": 1.2861,
-            "improved": false
+            "pre_err": 0.7504,
+            "post_err": 0.1139,
+            "improved": true
           },
           "GRU": {
             "lr": 0.0003,
-            "pre_err": 0.1431,
-            "post_err": 0.4076,
+            "pre_err": 0.3846,
+            "post_err": 0.8792,
             "improved": false
           },
           "ANN": {
             "lr": 5e-05,
-            "pre_err": 2.1886,
-            "post_err": 2.0473,
+            "pre_err": 2.0721,
+            "post_err": 1.3487,
             "improved": true
           }
         },
         "TMP2m/mv": {
           "HLSTM_GRU": {
-            "lr": 0.0001,
-            "pre_err": 3.7286,
-            "post_err": 1.4889,
-            "improved": true
+            "lr": 0.0003,
+            "pre_err": 0.6332,
+            "post_err": 1.5196,
+            "improved": false
           },
           "GRU": {
             "lr": 5e-05,
-            "pre_err": 0.8126,
-            "post_err": 0.073,
+            "pre_err": 0.3674,
+            "post_err": 0.002,
             "improved": true
           },
           "ANN": {
-            "lr": 5e-05,
-            "pre_err": 2.2795,
-            "post_err": 2.1784,
+            "lr": 0.0001,
+            "pre_err": 2.2185,
+            "post_err": 1.5806,
             "improved": true
           }
         }
       }
     },
     "Chennai": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "city": "Chennai",
       "adjusted": false,
       "groups": {}
