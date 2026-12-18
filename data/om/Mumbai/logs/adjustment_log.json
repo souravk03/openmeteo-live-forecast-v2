@@ -6548,5 +6548,11 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "city": "Mumbai",
+    "adjusted": false,
+    "groups": {}
   }
 ]
