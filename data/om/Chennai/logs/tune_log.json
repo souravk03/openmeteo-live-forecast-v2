@@ -1,12 +1,6 @@
 [
   {
     "city": "Chennai",
-    "tuned": false,
-    "groups": {},
-    "timestamp": "2026-11-02T20:44:03.619009"
-  },
-  {
-    "city": "Chennai",
     "tuned": true,
     "groups": {
       "PRmsl/mv": {
@@ -561,5 +555,11 @@
     "tuned": false,
     "groups": {},
     "timestamp": "2026-12-21T20:48:13.780847"
+  },
+  {
+    "city": "Chennai",
+    "tuned": false,
+    "groups": {},
+    "timestamp": "2026-12-22T22:43:15.112792"
   }
 ]
