@@ -1,83 +1,83 @@
 {
-  "generated_at": "2026-12-22T22:43:55.525777",
+  "generated_at": "2026-12-23T20:33:23.139337",
   "cities": {
     "Mumbai": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "city": "Mumbai",
       "adjusted": true,
       "groups": {
         "RH2m/mv": {
           "HLSTM_GRU": {
-            "lr": 0.0001,
-            "pre_err": 5.1887,
-            "post_err": 0.9425,
+            "lr": 5e-05,
+            "pre_err": 5.8551,
+            "post_err": 1.9625,
             "improved": true
           },
           "GRU": {
-            "lr": 0.0003,
-            "pre_err": 3.9298,
-            "post_err": 4.371,
-            "improved": false
+            "lr": 0.0001,
+            "pre_err": 1.608,
+            "post_err": 0.8699,
+            "improved": true
           },
           "ANN": {
-            "lr": 0.0001,
-            "pre_err": 4.7243,
-            "post_err": 4.3715,
+            "lr": 5e-05,
+            "pre_err": 1.6423,
+            "post_err": 1.2785,
             "improved": true
           }
         }
       }
     },
     "Delhi": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "city": "Delhi",
       "adjusted": true,
       "groups": {
         "TMP2m/uv": {
           "HLSTM_GRU": {
             "lr": 5e-05,
-            "pre_err": 0.3556,
-            "post_err": 0.2495,
+            "pre_err": 0.216,
+            "post_err": 0.2154,
             "improved": true
           },
           "GRU": {
-            "lr": 5e-05,
-            "pre_err": 1.1008,
-            "post_err": 1.1274,
+            "lr": 0.0001,
+            "pre_err": 0.8273,
+            "post_err": 1.4209,
             "improved": false
           },
           "ANN": {
-            "lr": 0.0001,
-            "pre_err": 2.9553,
-            "post_err": 1.108,
+            "lr": 5e-05,
+            "pre_err": 0.3723,
+            "post_err": 0.3021,
             "improved": true
           }
         }
       }
     },
     "Chennai": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "city": "Chennai",
       "adjusted": true,
       "groups": {
         "PRmsl/uv": {
           "HLSTM_GRU": {
-            "lr": 0.0001,
-            "pre_err": 28.5454,
-            "post_err": 177.9372,
+            "lr": 5e-05,
+            "pre_err": 4.4337,
+            "post_err": 81.1838,
             "improved": false
           },
           "GRU": {
             "lr": 5e-05,
-            "pre_err": 113.8725,
-            "post_err": 415.6409,
+            "pre_err": 257.9693,
+            "post_err": 381.1842,
             "improved": false
           },
           "ANN": {
             "lr": 5e-05,
-            "pre_err": 60.8896,
-            "post_err": 57.369,
-            "improved": true
+            "pre_err": 59.0554,
+            "post_err": 75.6439,
+            "improved": false
           }
         }
       }
