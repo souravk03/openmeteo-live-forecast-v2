@@ -6763,5 +6763,32 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-26",
+    "city": "Mumbai",
+    "adjusted": true,
+    "groups": {
+      "RH2m/mv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 0.0787,
+          "post_err": 1.3201,
+          "improved": false
+        },
+        "GRU": {
+          "lr": 5e-05,
+          "pre_err": 4.7647,
+          "post_err": 5.4994,
+          "improved": false
+        },
+        "ANN": {
+          "lr": 5e-05,
+          "pre_err": 2.7134,
+          "post_err": 3.3945,
+          "improved": false
+        }
+      }
+    }
   }
 ]
