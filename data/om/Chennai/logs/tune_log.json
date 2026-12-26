@@ -7,45 +7,6 @@
         "HLSTM_GRU": {
           "params": {
             "seq_len": 90,
-            "lr": 0.0008582361812997893,
-            "wd": 5.015095862871942e-06,
-            "batch_size": 8,
-            "dropout": 0.14185337568357495
-          },
-          "val_mse": 1000000000.0
-        },
-        "GRU": {
-          "params": {
-            "seq_len": 60,
-            "lr": 0.0006274459060348751,
-            "wd": 4.255082163011109e-06,
-            "batch_size": 32,
-            "dropout": 0.16563488862955741
-          },
-          "val_mse": 1000000000.0
-        },
-        "ANN": {
-          "params": {
-            "seq_len": 60,
-            "lr": 0.0029302331130076293,
-            "wd": 3.3906646015629358e-06,
-            "batch_size": 16,
-            "dropout": 0.1885775709815129
-          },
-          "val_mse": 1000000000.0
-        }
-      }
-    },
-    "timestamp": "2026-11-06T20:41:37.206629"
-  },
-  {
-    "city": "Chennai",
-    "tuned": true,
-    "groups": {
-      "PRmsl/mv": {
-        "HLSTM_GRU": {
-          "params": {
-            "seq_len": 90,
             "lr": 3.394899276067558e-05,
             "wd": 8.591798088481711e-06,
             "batch_size": 32,
@@ -430,5 +391,11 @@
     "tuned": false,
     "groups": {},
     "timestamp": "2026-12-25T20:38:35.828228"
+  },
+  {
+    "city": "Chennai",
+    "tuned": false,
+    "groups": {},
+    "timestamp": "2026-12-26T20:49:01.655635"
   }
 ]
