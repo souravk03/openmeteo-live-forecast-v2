@@ -4195,5 +4195,52 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-26",
+    "city": "Delhi",
+    "adjusted": true,
+    "groups": {
+      "TMP2m/uv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 3.2629,
+          "post_err": 2.7688,
+          "improved": true
+        },
+        "GRU": {
+          "lr": 0.0001,
+          "pre_err": 2.3731,
+          "post_err": 2.7424,
+          "improved": false
+        },
+        "ANN": {
+          "lr": 5e-05,
+          "pre_err": 2.1163,
+          "post_err": 1.9814,
+          "improved": true
+        }
+      },
+      "TMP2m/mv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 2.8512,
+          "post_err": 1.7308,
+          "improved": true
+        },
+        "GRU": {
+          "lr": 5e-05,
+          "pre_err": 2.2493,
+          "post_err": 1.3011,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 0.0001,
+          "pre_err": 2.0238,
+          "post_err": 1.5734,
+          "improved": true
+        }
+      }
+    }
   }
 ]
