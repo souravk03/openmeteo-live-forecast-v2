@@ -5732,5 +5732,52 @@
     "city": "Chennai",
     "adjusted": false,
     "groups": {}
+  },
+  {
+    "date": "2026-12-29",
+    "city": "Chennai",
+    "adjusted": true,
+    "groups": {
+      "RH2m/uv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 8.5417,
+          "post_err": 10.3526,
+          "improved": false
+        },
+        "GRU": {
+          "lr": 0.0001,
+          "pre_err": 11.8164,
+          "post_err": 9.0719,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 5e-05,
+          "pre_err": 11.0312,
+          "post_err": 11.6638,
+          "improved": false
+        }
+      },
+      "TMP2m/uv": {
+        "HLSTM_GRU": {
+          "lr": 0.0001,
+          "pre_err": 0.2751,
+          "post_err": 1.5479,
+          "improved": false
+        },
+        "GRU": {
+          "lr": 0.0001,
+          "pre_err": 0.2792,
+          "post_err": 2.0755,
+          "improved": false
+        },
+        "ANN": {
+          "lr": 0.0001,
+          "pre_err": 0.8747,
+          "post_err": 1.0969,
+          "improved": false
+        }
+      }
+    }
   }
 ]
