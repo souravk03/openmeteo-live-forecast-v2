@@ -1,102 +1,122 @@
 {
-  "generated_at": "2026-12-30T20:36:22.662073",
+  "generated_at": "2026-12-31T20:37:48.192869",
   "cities": {
     "Mumbai": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "city": "Mumbai",
       "adjusted": true,
       "groups": {
         "RH2m/uv": {
           "HLSTM_GRU": {
-            "lr": 0.0001,
-            "pre_err": 0.6544,
-            "post_err": 1.4789,
-            "improved": false
+            "lr": 5e-05,
+            "pre_err": 1.3317,
+            "post_err": 1.048,
+            "improved": true
           },
           "GRU": {
             "lr": 5e-05,
-            "pre_err": 2.6523,
-            "post_err": 4.2935,
+            "pre_err": 0.6039,
+            "post_err": 0.25,
+            "improved": true
+          },
+          "ANN": {
+            "lr": 5e-05,
+            "pre_err": 3.9801,
+            "post_err": 3.4341,
+            "improved": true
+          }
+        },
+        "TMP2m/uv": {
+          "HLSTM_GRU": {
+            "lr": 5e-05,
+            "pre_err": 0.2462,
+            "post_err": 1.4129,
+            "improved": false
+          },
+          "GRU": {
+            "lr": 0.0001,
+            "pre_err": 0.4858,
+            "post_err": 0.7613,
             "improved": false
           },
           "ANN": {
             "lr": 0.0003,
-            "pre_err": 2.8279,
-            "post_err": 2.8385,
+            "pre_err": 0.5506,
+            "post_err": 0.9111,
             "improved": false
           }
         },
         "TMP2m/mv": {
           "HLSTM_GRU": {
             "lr": 5e-05,
-            "pre_err": 1.881,
-            "post_err": 1.5759,
+            "pre_err": 1.0782,
+            "post_err": 0.9758,
             "improved": true
           },
           "GRU": {
-            "lr": 0.0001,
-            "pre_err": 2.8123,
-            "post_err": 1.6274,
+            "lr": 5e-05,
+            "pre_err": 1.1885,
+            "post_err": 1.0155,
             "improved": true
           },
           "ANN": {
             "lr": 0.0001,
-            "pre_err": 1.8269,
-            "post_err": 1.5521,
+            "pre_err": 0.8614,
+            "post_err": 0.7553,
             "improved": true
           }
         }
       }
     },
     "Delhi": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "city": "Delhi",
       "adjusted": true,
       "groups": {
         "TMP2m/uv": {
           "HLSTM_GRU": {
             "lr": 5e-05,
-            "pre_err": 0.8158,
-            "post_err": 0.9118,
+            "pre_err": 0.3113,
+            "post_err": 0.3659,
             "improved": false
           },
           "GRU": {
             "lr": 5e-05,
-            "pre_err": 0.2408,
-            "post_err": 0.4711,
+            "pre_err": 1.5228,
+            "post_err": 1.8933,
             "improved": false
           },
           "ANN": {
-            "lr": 5e-05,
-            "pre_err": 2.2189,
-            "post_err": 1.5651,
-            "improved": true
+            "lr": 0.0001,
+            "pre_err": 0.2489,
+            "post_err": 0.286,
+            "improved": false
           }
         },
         "TMP2m/mv": {
           "HLSTM_GRU": {
-            "lr": 5e-05,
-            "pre_err": 1.5787,
-            "post_err": 0.7444,
+            "lr": 0.0003,
+            "pre_err": 0.3711,
+            "post_err": 0.341,
             "improved": true
           },
           "GRU": {
             "lr": 5e-05,
-            "pre_err": 2.0506,
-            "post_err": 1.8397,
+            "pre_err": 0.2243,
+            "post_err": 0.0164,
             "improved": true
           },
           "ANN": {
-            "lr": 0.0001,
-            "pre_err": 2.0533,
-            "post_err": 0.8925,
-            "improved": true
+            "lr": 0.0003,
+            "pre_err": 0.062,
+            "post_err": 0.5073,
+            "improved": false
           }
         }
       }
     },
     "Chennai": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "city": "Chennai",
       "adjusted": false,
       "groups": {}
