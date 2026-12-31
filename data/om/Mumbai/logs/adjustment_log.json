@@ -6958,5 +6958,72 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-31",
+    "city": "Mumbai",
+    "adjusted": true,
+    "groups": {
+      "RH2m/uv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 1.3317,
+          "post_err": 1.048,
+          "improved": true
+        },
+        "GRU": {
+          "lr": 5e-05,
+          "pre_err": 0.6039,
+          "post_err": 0.25,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 5e-05,
+          "pre_err": 3.9801,
+          "post_err": 3.4341,
+          "improved": true
+        }
+      },
+      "TMP2m/uv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 0.2462,
+          "post_err": 1.4129,
+          "improved": false
+        },
+        "GRU": {
+          "lr": 0.0001,
+          "pre_err": 0.4858,
+          "post_err": 0.7613,
+          "improved": false
+        },
+        "ANN": {
+          "lr": 0.0003,
+          "pre_err": 0.5506,
+          "post_err": 0.9111,
+          "improved": false
+        }
+      },
+      "TMP2m/mv": {
+        "HLSTM_GRU": {
+          "lr": 5e-05,
+          "pre_err": 1.0782,
+          "post_err": 0.9758,
+          "improved": true
+        },
+        "GRU": {
+          "lr": 5e-05,
+          "pre_err": 1.1885,
+          "post_err": 1.0155,
+          "improved": true
+        },
+        "ANN": {
+          "lr": 0.0001,
+          "pre_err": 0.8614,
+          "post_err": 0.7553,
+          "improved": true
+        }
+      }
+    }
   }
 ]
