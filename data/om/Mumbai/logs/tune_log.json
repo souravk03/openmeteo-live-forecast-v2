@@ -1,45 +1,6 @@
 [
   {
     "city": "Mumbai",
-    "tuned": true,
-    "groups": {
-      "RH2m/mv": {
-        "HLSTM_GRU": {
-          "params": {
-            "seq_len": 90,
-            "lr": 0.00022315515177106422,
-            "wd": 0.0005798498322320953,
-            "batch_size": 32,
-            "dropout": 0.22398603041408663
-          },
-          "val_mse": 1000000000.0
-        },
-        "GRU": {
-          "params": {
-            "seq_len": 30,
-            "lr": 9.040560696009128e-05,
-            "wd": 0.00010364494675925347,
-            "batch_size": 8,
-            "dropout": 0.0602664549808369
-          },
-          "val_mse": 1000000000.0
-        },
-        "ANN": {
-          "params": {
-            "seq_len": 30,
-            "lr": 0.0002815326704157215,
-            "wd": 0.0001376773498640177,
-            "batch_size": 8,
-            "dropout": 0.16582266680649038
-          },
-          "val_mse": 1000000000.0
-        }
-      }
-    },
-    "timestamp": "2026-11-12T20:38:18.645310"
-  },
-  {
-    "city": "Mumbai",
     "tuned": false,
     "groups": {},
     "timestamp": "2026-11-13T20:34:14.457745"
@@ -595,5 +556,11 @@
     "tuned": false,
     "groups": {},
     "timestamp": "2026-12-31T20:32:29.634558"
+  },
+  {
+    "city": "Mumbai",
+    "tuned": false,
+    "groups": {},
+    "timestamp": "2027-01-01T21:17:14.288117"
   }
 ]
