@@ -4477,5 +4477,11 @@
         }
       }
     }
+  },
+  {
+    "date": "2027-01-01",
+    "city": "Delhi",
+    "adjusted": false,
+    "groups": {}
   }
 ]
